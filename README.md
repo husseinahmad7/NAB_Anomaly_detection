@@ -118,6 +118,25 @@ nab_data/
 └── combined_labels.json          # Ground truth labels
 anamoly_detection.ipynb           # Main notebook
 ```
+## Result
+
+i found that this is the optimal:
+```python
+{
+            'run_name': 'seq_150',
+            'architecture': 'bidirectional',
+            'sequence_length': 150,
+            'epochs': 50,
+            'batch_size': 32,
+            'train_split': 0.7,
+            'threshold_percentile': 99.5
+        }
+```
+
+seq_150:
+  Precision: 0.8645
+  Recall: 0.8710
+  F1: 0.8677
 
 ## References
 
