@@ -141,7 +141,7 @@ seq_150:
 ## References
 
 - [NAB GitHub](https://github.com/numenta/NAB)
-- [Deep Autoencoders for Time Series Anomaly Detection](https://arxiv.org/abs/1905.11848)
+- [Deep Autoencoders for Time Series Anomaly Detection](https://www.tensorflow.org/tutorials/generative/autoencoder)
 - TensorFlow/Keras Documentation
 
 ## License
